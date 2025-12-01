@@ -1,0 +1,255 @@
+Category,Abbreviation,Full_Name,Country,Famous_Meal,Connected_Cities,Distances_km,Popularity
+city,blr,Bangalore,India,Masala Dosa,"del,chn,mum","350,290,840",91
+city,del,Delhi,India,Chole Bhature,"blr,mum,kol","350,500,1300",24
+city,mum,Mumbai,India,Vada Pav,"del,blr,goa","500,840,590",13
+city,chn,Chennai,India,Idli Sambar,"blr,hyd,kol","290,520,1360",45
+city,hyd,Hyderabad,India,Biryani,"chn,blr,mum","520,570,700",41
+city,kol,Kolkata,India,Rasgulla,"del,pat,bkk","1300,560,2810",38
+city,pun,Pune,India,Misal Pav,"mum,blr","150,840",27
+city,ahm,Ahmedabad,India,Dhokla,"jai,sur","650,280",23
+city,jai,Jaipur,India,Dal Baati,"del,ahm","260,650",96
+city,sur,Surat,India,Locho,"ahm,vad","280,100",79
+city,vad,Vadodara,India,Sev Usal,"sur,ind","100,310",21
+city,ind,Indore,India,Poha,"vad,bhop","310,190",85
+city,bhop,Bhopal,India,Bhutte Ka Kees,"ind,del","190,820",64
+city,pat,Patna,India,Litti Chokha,"kol,del","560,950",14
+city,luc,Lucknow,India,Tunday Kabab,"pat,del","500,550",13
+city,mys,Mysore,India,Mysore Pak,"blr,coo","145,120",21
+city,coo,Coorg,India,Pandi Curry,"mys,goa","120,300",37
+city,ooty,Ooty,India,Tea & Varkey,"mys,chn","130,500",39
+city,man,Manali,India,Sidu,"del,shim","540,250",74
+city,shim,Shimla,India,Chana Madra,"del,man","350,250",87
+city,leh,Leh,India,Thukpa,"man,shim","480,510",13
+city,goa,Goa,India,Seafood Curry,"mum,blr","590,560",81
+city,coch,Kochi,India,Kerala Sadya,"blr,triv","550,220",35
+city,triv,Trivandrum,India,Appam,"coch,mad","220,700",93
+city,mad,Madurai,India,Idiyappam,"triv,chn","300,460",99
+city,par,Paris,France,Croissant,"lon,ber","340,1050",79
+city,lon,London,UK,Fish and Chips,"par,nyc","340,5570",63
+city,dub,Dubai,UAE,Shawarma,"del,lon","2200,5500",38
+city,sin,Singapore,Singapore,Laksa,"kln,tok","350,5300",67
+city,bkk,Bangkok,Thailand,Pad Thai,"sin,hkg","1430,1700",85
+city,tok,Tokyo,Japan,Sushi,"sin,syd","5300,7800",45
+city,syd,Sydney,Australia,Lamington,"tok,bali","7800,4600",10
+city,bali,Bali,Indonesia,Satay,"sin,syd","2550,4600",30
+city,nyc,New York,USA,Bagel,"lon,tor","5570,570",99
+city,tor,Toronto,Canada,Poutine,"nyc,la","570,3500",64
+city,la,Los Angeles,USA,Tacos,"nyc,mex","3930,2480",53
+city,mex,Mexico City,Mexico,Tortilla Soup,"la,rio","2480,7200",45
+city,rio,Rio de Janeiro,Brazil,Feijoada,"mex,cap","7200,6440",29
+city,cap,Cape Town,South Africa,Bunny Chow,"rio,mad","6440,8370",37
+city,mad,Madrid,Spain,Paella,"par,lon","1250,1270",53
+city,ber,Berlin,Germany,Bratwurst,"par,zur","1050,870",23
+city,zur,Zurich,Switzerland,Fondue,"ber,rom","870,1100",21
+city,rom,Rome,Italy,Pizza,"par,ven","1100,400",58
+city,ven,Venice,Italy,Pasta,"rom,ath","400,900",22
+city,ath,Athens,Greece,Moussaka,"rom,ist","800,780",55
+city,ist,Istanbul,Turkey,Kebab,"ath,mos","780,1800",54
+city,mos,Moscow,Russia,Pelmeni,"ist,ber","1800,1600",87
+city,hkg,Hong Kong,China,Dim Sum,"bkk,tok","1700,2900",43
+city,kln,Kuala Lumpur,Malaysia,Nasi Lemak,"sin,bkk","350,1230",15
+city,sfo,San Francisco,USA,Sourdough,"la,nyc","600,4130",68
+city,dubln,Dublin,Ireland,Stew,"lon,par","460,800",78
+city,cai,Cairo,Egypt,Koshari,"doa,ist","2200,1500",25
+city,doa,Doha,Qatar,Machboos,"dub,cai","380,2200",58
+city,hon,Honolulu,USA,Poke,la,2550,20
+city,bcn,Barcelona,Spain,Tapas,"par,mad","1030,620",80
+city,brs,Brussels,Belgium,Chocolate,"par,ber","300,650",47
+city,ams,Amsterdam,Netherlands,Stroopwafel,"par,ber","430,650",90
+city,kiev,Kyiv,Ukraine,Borscht,"mos,ber","850,1500",89
+city,jal,Jalandhar,India,Chhole,"del,pun","400,170",56
+mode,,Flight,,,,,74
+mode,,Train,,,,,25
+mode,,Bus,,,,,91
+mode,,Car,,,,,9
+mode,,Ferry,,,,,6
+mode,,Cruise,,,,,85
+mode,,Motorcycle,,,,,30
+mode,,Bicycle,,,,,99
+mode,,Metro,,,,,38
+mode,,Tram,,,,,11
+mode,,Cable Car,,,,,30
+mode,,Helicopter,,,,,13
+mode,,Coach,,,,,49
+mode,,RideShare,,,,,36
+mode,,Taxi,,,,,59
+mode,,Shuttle,,,,,82
+mode,,Private Jet,,,,,47
+mode,,Luxury Bus,,,,,21
+mode,,RV,,,,,48
+mode,,Bike Rental,,,,,46
+airline,,Indigo,,,,,27
+airline,,Air India,,,,,86
+airline,,Emirates,,,,,35
+airline,,Qatar Airways,,,,,90
+airline,,Vistara,,,,,88
+airline,,GoFirst,,,,,83
+airline,,SpiceJet,,,,,10
+airline,,Lufthansa,,,,,78
+airline,,British Airways,,,,,82
+airline,,American Airlines,,,,,22
+airline,,Delta,,,,,69
+airline,,Singapore Airlines,,,,,94
+airline,,Cathay Pacific,,,,,32
+airline,,Air France,,,,,21
+airline,,KLM,,,,,60
+airline,,Etihad,,,,,49
+airline,,Turkish Airlines,,,,,35
+airline,,Air Canada,,,,,82
+airline,,Qantas,,,,,89
+airline,,Jet Airways,,,,,72
+season,,Winter,,,,,29
+season,,Summer,,,,,88
+season,,Spring,,,,,42
+season,,Autumn,,,,,99
+season,,Monsoon,,,,,100
+season,,Off-season,,,,,8
+season,,Peak season,,,,,30
+season,,Shoulder season,,,,,5
+season,,Dry season,,,,,41
+season,,Wet season,,,,,52
+activity,,Trekking,,,,,35
+activity,,Hiking,,,,,9
+activity,,Scuba Diving,,,,,28
+activity,,Paragliding,,,,,73
+activity,,Surfing,,,,,92
+activity,,Sightseeing,,,,,41
+activity,,Safari,,,,,28
+activity,,Shopping,,,,,84
+activity,,Camping,,,,,64
+activity,,Skiing,,,,,51
+activity,,Temple Visit,,,,,83
+activity,,Desert Safari,,,,,59
+activity,,Food Tour,,,,,19
+activity,,Cultural Show,,,,,34
+activity,,River Rafting,,,,,18
+activity,,City Walk,,,,,32
+activity,,Hot Air Balloon,,,,,96
+activity,,Bungee Jumping,,,,,72
+activity,,Zip Lining,,,,,69
+activity,,Wildlife Tour,,,,,34
+activity,,Cycling,,,,,96
+activity,,Beach Volleyball,,,,,75
+activity,,Snorkeling,,,,,55
+activity,,Deep Sea Fishing,,,,,75
+activity,,Island Hopping,,,,,52
+activity,,Sailing,,,,,47
+activity,,Wine Tasting,,,,,29
+activity,,Spa Retreat,,,,,18
+activity,,Yoga Retreat,,,,,66
+activity,,Photography Tour,,,,,64
+activity,,Historical Tour,,,,,12
+activity,,Museum Visit,,,,,97
+activity,,Cruise Excursion,,,,,7
+activity,,Heli-Skiing,,,,,15
+activity,,Rock Climbing,,,,,20
+activity,,Caving,,,,,81
+activity,,Horse Riding,,,,,21
+activity,,Golf,,,,,88
+activity,,Kayaking,,,,,55
+activity,,Fishing,,,,,77
+activity,,Bird Watching,,,,,9
+hotel,,Marriott,,,,,50
+hotel,,Hilton,,,,,49
+hotel,,Radisson,,,,,77
+hotel,,Hyatt,,,,,60
+hotel,,Novotel,,,,,68
+hotel,,Taj,,,,,33
+hotel,,ITC,,,,,71
+hotel,,Lemon Tree,,,,,2
+hotel,,Airbnb,,,,,88
+hotel,,Treebo,,,,,93
+hotel,,Oyo,,,,,15
+hotel,,Four Seasons,,,,,88
+hotel,,Sheraton,,,,,69
+hotel,,InterContinental,,,,,97
+hotel,,Accor,,,,,35
+hotel,,Mandarin Oriental,,,,,99
+hotel,,Shangri-La,,,,,83
+hotel,,Ritz-Carlton,,,,,44
+hotel,,Fairmont,,,,,15
+hotel,,HostelWorld,,,,,38
+hotel,,Hostel International,,,,,56
+hotel,,Citadines,,,,,21
+hotel,,Premier Inn,,,,,59
+hotel,,Best Western,,,,,1
+hotel,,Crowne Plaza,,,,,93
+hotel,,Hotel Plaza,,,,,93
+hotel,,B&B,,,,,34
+hotel,,Aparthotel,,,,,65
+hotel,,Park Hyatt,,,,,98
+hotel,,Wyndham,,,,,23
+meal_type,,Vegetarian,,,,,65
+meal_type,,Vegan,,,,,14
+meal_type,,Non-Vegetarian,,,,,81
+meal_type,,Continental,,,,,39
+meal_type,,Chinese,,,,,82
+meal_type,,Italian,,,,,65
+meal_type,,North Indian,,,,,78
+meal_type,,South Indian,,,,,26
+meal_type,,Thai,,,,,20
+meal_type,,Japanese,,,,,48
+meal_type,,Mediterranean,,,,,98
+meal_type,,Mexican,,,,,21
+meal_type,,Brazilian,,,,,70
+meal_type,,French,,,,,100
+meal_type,,Spanish,,,,,68
+meal_type,,Middle Eastern,,,,,1
+meal_type,,Korean,,,,,77
+meal_type,,Indonesian,,,,,42
+meal_type,,Seafood,,,,,63
+meal_type,,Street Food,,,,,3
+budget,,Budget,,,,,15
+budget,,Standard,,,,,47
+budget,,Moderate,,,,,40
+budget,,Premium,,,,,31
+budget,,Luxury,,,,,8
+budget,,Ultra Luxury,,,,,31
+budget,,Backpacker,,,,,73
+budget,,Business Class,,,,,11
+budget,,Economy,,,,,11
+budget,,Family,,,,,94
+companion,,Solo,,,,,63
+companion,,Couple,,,,,9
+companion,,Family,,,,,98
+companion,,Friends,,,,,69
+companion,,Group,,,,,99
+companion,,Corporate,,,,,17
+companion,,Honeymoon,,,,,17
+companion,,Adventure Partner,,,,,85
+companion,,Senior,,,,,61
+companion,,Student,,,,,71
+abbreviation,nyc,New York,USA,,,,22
+abbreviation,sgp,Singapore,Singapore,,,,34
+abbreviation,bkk,Bangkok,Thailand,,,,68
+abbreviation,blr,Bangalore,India,,,,78
+abbreviation,del,Delhi,India,,,,55
+abbreviation,mum,Mumbai,India,,,,28
+abbreviation,chn,Chennai,India,,,,70
+abbreviation,hyd,Hyderabad,India,,,,97
+abbreviation,par,Paris,France,,,,94
+abbreviation,lon,London,UK,,,,89
+abbreviation,dub,Dubai,UAE,,,,26
+abbreviation,tok,Tokyo,Japan,,,,92
+abbreviation,syd,Sydney,Australia,,,,40
+abbreviation,bali,Bali,Indonesia,,,,52
+abbreviation,la,Los Angeles,USA,,,,86
+abbreviation,tor,Toronto,Canada,,,,84
+abbreviation,mad,Madrid,Spain,,,,48
+abbreviation,ber,Berlin,Germany,,,,57
+abbreviation,rom,Rome,Italy,,,,67
+abbreviation,ath,Athens,Greece,,,,58
+abbreviation,ist,Istanbul,Turkey,,,,16
+abbreviation,mos,Moscow,Russia,,,,32
+abbreviation,cai,Cairo,Egypt,,,,29
+abbreviation,rio,Rio de Janeiro,Brazil,,,,9
+abbreviation,cap,Cape Town,South Africa,,,,44
+abbreviation,kln,Kuala Lumpur,Malaysia,,,,3
+abbreviation,hon,Hong Kong,China,,,,76
+abbreviation,zur,Zurich,Switzerland,,,,71
+abbreviation,ven,Venice,Italy,,,,30
+abbreviation,bcn,Barcelona,Spain,,,,76
+abbreviation,sfo,San Francisco,USA,,,,29
+abbreviation,dubln,Dublin,Ireland,,,,1
+abbreviation,mex,Mexico City,Mexico,,,,10
+abbreviation,jal,Jalandhar,India,,,,91
